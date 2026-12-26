@@ -3,7 +3,7 @@
   "kdf": "PBKDF2-SHA256",
   "iterations": 310000,
   "cipher": "AES-256-GCM",
-  "salt": "wym9agPdGocDxu2SKwHEzA==",
+  "salt": "D0rm2i+0CmInXZ/qqduo9A==",
   "files": {
     "index.apple-touch-icon.png": {
       "type": "image/png"
